@@ -1,11 +1,13 @@
 use std::fs::read_to_string;
 
-use crate::day1::solve_day_1;
+use crate::{day1::solve_day_1, day2::solve_day_2};
 
 mod day1;
+mod day2;
 
 fn main() {
-    solve_day_1();
+    //solve_day_1();
+    solve_day_2();
 }
 
 pub fn read_input_lines(name: &str) -> Vec<String> {
