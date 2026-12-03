@@ -1,0 +1,16 @@
+use std::fs::read_to_string;
+
+use crate::day1::solve_day_1;
+
+mod day1;
+
+fn main() {
+    solve_day_1();
+}
+
+pub fn read_input_lines(name: &str) -> Vec<String> {
+    return read_to_string(format!("assets/{name}.txt")).unwrap()
+        .split("\n")
+        .map(|s| s.to_string())
+        .collect();
+}
